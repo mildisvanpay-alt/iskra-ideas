@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Искра — генератор идей для небольших проектов. Найди вдохновение для своей следующей задумки.">
+  <title>Искра — генератор идей</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app" aria-labelledby="page-title">
+    <header class="intro">
+      <p class="eyebrow">Твоя следующая задумка начинается здесь</p>
+      <h1 id="page-title">Искра<span aria-hidden="true"> ✨</span></h1>
+      <p class="description">Небольшая идея может стать большим проектом. Нажми кнопку и посмотри, что можно создать.</p>
+    </header>
+
+    <section class="idea-panel" aria-labelledby="idea-heading" aria-live="polite">
+      <h2 id="idea-heading">Готов зажечь идею?</h2>
+      <p id="idea-text">Здесь появится идея для твоего следующего проекта.</p>
+    </section>
+
+    <button class="idea-button" id="idea-button" type="button">
+      Подкинуть идею
+      <span aria-hidden="true">→</span>
+    </button>
+
+    <p class="footer-note">Сделано для любопытных и смелых ✦</p>
+  </main>
+</body>
+</html>

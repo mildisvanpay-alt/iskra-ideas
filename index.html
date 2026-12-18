@@ -3,28 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Искра — генератор идей для небольших проектов. Найди вдохновение для своей следующей задумки.">
-  <title>Искра — генератор идей</title>
+  <meta name="description" content="Генератор идей для небольших проектов: получи задумку для сайта, приложения или учебной работы и начни с простого прототипа.">
+  <meta name="theme-color" content="#a34ce0">
+  <link rel="canonical" href="https://mildisvanpay-alt.github.io/iskra-ideas/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Искра">
+  <meta property="og:title" content="Искра — генератор идей для проектов">
+  <meta property="og:description" content="Подбери случайную идею для сайта, приложения или учебного проекта. Бесплатно и без регистрации.">
+  <meta property="og:url" content="https://mildisvanpay-alt.github.io/iskra-ideas/">
+  <meta name="twitter:card" content="summary">
+  <title>Искра — генератор идей для проектов</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <main class="app" aria-labelledby="page-title">
     <header class="intro">
-      <p class="eyebrow">Твоя следующая задумка начинается здесь</p>
-      <h1 id="page-title">Искра<span aria-hidden="true"> ✨</span></h1>
-      <p class="description">Небольшая идея может стать большим проектом. Нажми кнопку и посмотри, что можно создать.</p>
+      <p class="eyebrow">Искра ✨</p>
+      <h1 id="page-title">Генератор идей для проекта</h1>
+      <p class="description">Не знаешь, что создать? Получи случайную идею для сайта, приложения или учебного проекта. Выбери задумку и начни с простого прототипа.</p>
     </header>
 
     <section class="idea-panel" aria-labelledby="idea-heading" aria-live="polite">
-      <h2 id="idea-heading">Готов зажечь идею?</h2>
-      <p id="idea-text">Здесь появится идея для твоего следующего проекта.</p>
+      <h2 id="idea-heading">Пример идеи: генератор цветовой палитры</h2>
+      <p id="idea-text">Создай инструмент, который подбирает несколько сочетающихся цветов и показывает их HEX-коды — палитру можно сразу использовать в дизайне.</p>
     </section>
 
     <button class="idea-button" id="idea-button" type="button">
-      Подкинуть идею
+      Подобрать другую идею
       <span aria-hidden="true">→</span>
     </button>
+    <p class="button-hint">Нажми кнопку, чтобы получить новую случайную задумку.</p>
+
+    <section class="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">Как пользоваться генератором идей</h2>
+      <ol class="guide-steps">
+        <li><strong>Нажми кнопку.</strong> «Искра» покажет случайную идею с коротким описанием.</li>
+        <li><strong>Выбери то, что интересно.</strong> Идею можно упростить, изменить или дополнить.</li>
+        <li><strong>Собери первый прототип.</strong> Начни с одной страницы и одной полезной функции.</li>
+      </ol>
+      <p class="guide-note">Генератор подойдёт, если ты ищешь идею для небольшого сайта, приложения, учебной работы или первого пет-проекта. Регистрация не нужна: подбор работает прямо в браузере.</p>
+    </section>
+
+    <noscript>
+      <p class="noscript-note">Чтобы получать новые идеи по кнопке, включи JavaScript в браузере.</p>
+    </noscript>
 
     <p class="footer-note">Сделано для любопытных и смелых ✦</p>
   </main>
